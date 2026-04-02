@@ -27,7 +27,7 @@ const projetosData = [
         titulo: "Dashboard de Futebol",
         descricao: "Dashboard interativo de futebol europeu com Python e Streamlit, analisando mais de 12.000 jogos de 5 ligas (2014–2020) com métricas como xGoals, rankings e desempenho por equipe.",
         tags: ["Python", "Streamlit", "Dashboard"],
-        imagem: soccerProjectImg,
+        imagem: futebol.jpg,
         link: "https://isaquesena-portfolio-dashfut.streamlit.app/"
     },
     {
