@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import climateProjectImg from '../assets/climate-project.png';
 import etlHealthImg from '../assets/etl-health-project.png';
-import soccerProjectImg from '../assets/dashboard-football.svg';
+import soccerProjectImg from '../assets/futebol.jpg';
 import bacenImg from '../assets/bacen.jpg';
 
 const projetosData = [
@@ -27,7 +27,7 @@ const projetosData = [
         titulo: "Dashboard de Futebol",
         descricao: "Dashboard interativo de futebol europeu com Python e Streamlit, analisando mais de 12.000 jogos de 5 ligas (2014–2020) com métricas como xGoals, rankings e desempenho por equipe.",
         tags: ["Python", "Streamlit", "Dashboard"],
-        imagem: SoccerImg,
+        imagem: soccerProjectImg,
         link: "https://isaquesena-portfolio-dashfut.streamlit.app/"
     },
     {
