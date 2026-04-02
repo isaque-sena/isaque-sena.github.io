@@ -1,0 +1,5 @@
+﻿src/components/About.tsx(3,31): error TS2307: Cannot find module '../assets/about-illustration.png' or its corresponding type declarations.
+src/components/Projects.tsx(3,31): error TS2307: Cannot find module '../assets/climate-project.png' or its corresponding type declarations.
+src/components/Projects.tsx(4,26): error TS2307: Cannot find module '../assets/etl-health-project.png' or its corresponding type declarations.
+src/components/Projects.tsx(5,30): error TS2307: Cannot find module '../assets/soccer-project.png' or its corresponding type declarations.
+src/components/Projects.tsx(6,22): error TS2307: Cannot find module '../assets/bacen.jpg' or its corresponding type declarations.

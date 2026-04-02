@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import climateProjectImg from '../assets/climate-project.png';
 import etlHealthImg from '../assets/etl-health-project.png';
-import soccerProjectImg from '../assets/soccer-project.png';
+import soccerProjectImg from '../assets/dashboard-football.svg';
 import bacenImg from '../assets/bacen.jpg';
 
 const projetosData = [
