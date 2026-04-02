@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import climateProjectImg from '../assets/climate-project.png';
 import etlHealthImg from '../assets/etl-health-project.png';
 import soccerProjectImg from '../assets/soccer-project.png';
+import bacenImg from '../assets/bacen.jpg';
 
 const projetosData = [
     {
@@ -29,6 +30,22 @@ const projetosData = [
         imagem: soccerProjectImg,
         link: "https://isaquesena-portfolio-dashfut.streamlit.app/"
     },
+    {
+        id: 4,
+        titulo: "API biblioteca-br",
+        descricao: "Projeto que visa unificar o acesso facilitado aos dados do BACEN e IBGE em uma única biblioteca e código.",
+        tags: ["Python", "API", "Dados Públicos"],
+        imagem: bacenImg,
+        link: "https://github.com/senaanalytics/biblioteca-br"
+    },
+    {
+        id: 5,
+        titulo: "RoadMap com I.A",
+        descricao: "RoadMap utilizando I.A baseado na descrição da vaga colada pelo usuário",
+        tags: ["IA", "Streamlit", "Python"],
+        imagem: "https://images.unsplash.com/photo-1516116216624-53e697fedbea?q=80&w=800&auto=format&fit=crop",
+        link: "https://roadmapai-isaque.streamlit.app/"
+    }
 ];
 
 export const Projects = () => {
