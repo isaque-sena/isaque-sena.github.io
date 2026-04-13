@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
@@ -11,9 +11,9 @@ import { Footer } from './components/Footer';
 
 export default function App() {
   return (
-    <div className="relative flex min-h-screen w-full flex-col overflow-x-hidden selection:bg-primary/20 selection:text-primary">
+    <div className="min-h-screen w-full bg-page text-ink">
       <Header />
-      <main className="flex-1 pt-20">
+      <main className="mx-auto w-full max-w-4xl px-6 pb-20 pt-24">
         <Hero />
         <About />
         <Skills />
